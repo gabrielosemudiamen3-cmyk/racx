@@ -3,137 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shop Single Page - RACX</title>
-    <!---title    
-    swiper css link-->
+    <title>Home - RACX</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <!---custom css link--->
     <link rel="stylesheet" href="style.css">
-    <!---boxicon cdn link--->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
-
-
 </head>
 <body>
-    
-        <!--top header section start-->
+    <!--top header section start-->
     <div class="top-header">
         <div class="out-box">
             <div class="inside-box">
                 <div class="col-1">
-                    <span><i class='bx bxs-envelope'></i>oseagwinagabrielgmail.com</span>
+                    <span><i class='bx bxs-envelope'></i>oseagwinagabriel@gmail.com</span>
                     <span><i class='bx bxs-phone'></i>+(234) 703 523 3043</span>
                     <span><i class='bx bxs-alarm'></i>Mon - Sat (08 AM - 10PM)</span>
                 </div>
                 <div class="col-2">
-                    <a href="./login.html"><i class='bx bx-right-arrow-alt' ></i>Login</a>
-                    <a href="./logout.html"><i class='bx bx-user' ></i>Register</a>
+                    <a href="./login.html"><i class='bx bx-right-arrow-alt'></i>Login</a>
+                    <a href="./register.html"><i class='bx bx-user'></i>Register</a>
                     <span>Follow Us</span>
                     <div class="socials">
-                        <a href="https://facebook.com/xilver"><i class='bx bxl-facebook' ></i>FBP</a>
-                        <i class='bx bxl-instagram' ></i>
-                        <i class='bx bxl-twitter' ></i>
-                        <i class='bx bxl-linkedin' ></i>
+                        <a href="https://facebook.com/xilver" target="_blank"><i class='bx bxl-facebook'></i></a>
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <!----navbar section start---->
+
+    <!--navbar section start-->
     <header class="header">
         <div class="logo">
-            <img src="./logo.png" alt="">
+            <a href="./index.html"><img src="./logo.png" alt="RACX"></a>
         </div>
         <nav>
             <div class="navbar">
-                <div class="navLink">
-                    <li><a href="./index.html">HOME</a></li>
+                <ul class="navLink">
+                    <li><a href="./index.html" class="active">HOME</a></li>
                     <li><a href="./about.html">About</a></li>
-                    <li><a href="#">Inventory<i class='bx bx-chevron-down' ></i></a>
+                    <li><a href="#">Inventory<i class='bx bx-chevron-down'></i></a>
                         <ul class="drop-down">
                             <li><a href="./inventory_grid.html">Inventory Grid</a></li>
                             <li><a href="./inventory_list.html">Inventory List</a></li>
                             <li><a href="./inventory_single.html">Inventory Single</a></li>
                         </ul>
                     </li>
-                    <li><a href="#">Pages<i class='bx bx-chevron-down' ></i></a>
-                    <ul class="drop-down">
-                        <li><a href="/about.html">About</a></li>
-                        <li><a href="#">Car Listing<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-two">
-                                <li><a href="./listing_grid.html">Listing Grid</a></li>
-                                <li><a href="./listing_list.html">Listing List</a></li>
-                                <li><a href="./listing_single.html">Listing Single</a></li>
-                                <li><a href="./compare.html">Compare</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">My Account<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-three">
-                                <li><a href="./dashboard.html">Dashboard</a></li>
-                                <li><a href="./profile.html">My Profile</a></li>
-                                <li><a href="./listing.html">My Listings</a></li>
-                                <li><a href="./addListing.html">Add Listings</a></li>
-                                <li><a href="./favorites.html">My Favorites</a></li>
-                                <li><a href="./message.html">Message</a></li>
-                                <li><a href="./settings.html">Settings</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">Authentication<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-four">
-                                <li><a href="./login.html">Login</a></li>
-                                <li><a href="./logout.html">Register</a></li>
-                                <li><a href="./reset.html">Forget Password</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">Services<i class='bx bx-chevron-right chev' ></i></a>
-                <ul class="drop-down-five">
-                    <li><a href="./services.html">Services</a></li>
-                    <li><a href="./service_single.html">Service Single</a></li>
+                    <li><a href="#">Pages<i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./about.html">About</a></li>
+                            <li><a href="#">Car Listing<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-two">
+                                    <li><a href="./listing_grid.html">Listing Grid</a></li>
+                                    <li><a href="./listing_list.html">Listing List</a></li>
+                                    <li><a href="./listing_single.html">Listing Single</a></li>
+                                    <li><a href="./compare.html">Compare</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">My Account<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-three">
+                                    <li><a href="./dashboard.html">Dashboard</a></li>
+                                    <li><a href="./profile.html">My Profile</a></li>
+                                    <li><a href="./listing.html">My Listings</a></li>
+                                    <li><a href="./addListing.html">Add Listings</a></li>
+                                    <li><a href="./favorites.html">My Favorites</a></li>
+                                    <li><a href="./message.html">Message</a></li>
+                                    <li><a href="./settings.html">Settings</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Authentication<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-four">
+                                    <li><a href="./login.html">Login</a></li>
+                                    <li><a href="./register.html">Register</a></li>
+                                    <li><a href="./reset.html">Forget Password</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Services<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-five">
+                                    <li><a href="./services.html">Services</a></li>
+                                    <li><a href="./service_single.html">Service Single</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Dealer<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-six">
+                                    <li><a href="./dealer.html">Dealer</a></li>
+                                    <li><a href="./dealer_single.html">Dealer Single</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./extra_pages.html">Extra Pages</a></li>
+                            <li><a href="./team.html">Our Team</a></li>
+                            <li><a href="./price.html">Pricing Plan</a></li>
+                            <li><a href="./calculator.html">Calculator</a></li>
+                            <li><a href="./faq.html">FAQ</a></li>
+                            <li><a href="./testimonial.html">Testimonials</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Shop <i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./shop.html">Shop</a></li>
+                            <li><a href="./shop_cart.html">Shop Cart</a></li>
+                            <li><a href="./shop_checkout.html">Shop Checkout</a></li>
+                            <li><a href="./shop_single.html">Shop Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Blog<i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./blog.html">Blog</a></li>
+                            <li><a href="./blog_single.html">Blog Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./contact.html">Contact</a></li>
                 </ul>
-            </li>
-            <li><a href="#">Dealer<i class='bx bx-chevron-right chev' ></i></a>
-                <ul class="drop-down-six">
-                    <li><a href="./dealer.html">Dealer</a></li>
-                    <li><a href="./dealer_single.html">Dealer Single</a></li>
-                </ul>
-            </li>
-            <li><a href="./extra_pages.html">Extra Pages</a></li>
-            <li><a href="./team.html">Our Team</a></li>
-            <li><a href="./price.html">Pricing Plan</a></li>
-            <li><a href="./calculator. html">Calculator</a></li>
-            <li><a href="./faq.html">FAQ</a></li>
-            <li><a href="./testimonial.html">Testimonials</a></li>
-        </ul>
-    </li>
-    <li><a href="#">Shop <i class='bx bx-chevron-down' ></i></a>
-        <ul class="drop-down">
-            <li><a href="./shop.html">Shop</a></li>
-            <li><a href="./shop_cart.html">Shop Cart</a></li>
-            <li><a href="./shop_checkout.html">Shop Checkout</a></li>
-            <li><a href="./shop_single.html" class="active">Shop Single</a></li>
-        </ul>
-    </li>
-                <li><a href="#">Blog<i class='bx bx-chevron-down' ></i></a>
-                    <ul class="drop-down">
-                        <li><a href="./blog.html">Blog</a></li>
-                        <li><a href="./blog_single.html">Blog Single</a></li>
-                    </ul>
-                </li>
-                <li><a href="./contact.html">Contact</a></li>
-            </ul>                       
-            
-            
-            <div class="others">
-                <i class="bx bx-search"></i>
-                <i class="bx bx-cart-download cart"></i>
-                <button class="addBtn"><i class="bx bx-plus-circle">Add Listing</i></button>
-                <i class="bx bx-menu-alt-left" id="menuBar"></i>
+
+                <div class="others">
+                    <i class="bx bx-search" title="Search"></i>
+                    <i class="bx bx-cart-download cart" title="View Cart"></i>
+                    <button class="addBtn"><i class="bx bx-plus-circle"></i> Add Listing</button>
+                    <i class="bx bx-menu-alt-left" id="menuBar"></i>
+                </div>
             </div>
         </nav>
     </header>
-    
-    <!----home section start---->
+    <!--home section start-->
     <div class="home">
         <div class="swiper myHome">
             <div class="swiper-wrapper">
@@ -141,63 +133,51 @@
                     <div class="col-1">
                         <h4>Welcome to RACX!</h4>
                         <h1>best way to find <br>your <span>dream</span> car</h1>
-                        <p>Lorem ipsum, our product are well made and available worldwide.</p>
-
+                        <p>Inspected new and pre-owned vehicles available with flexible financing.</p>
                         <div class="button">
-                            <button type="submit" class="about">About More <i class="bx bx-right-arrow-alt"></i></button>
-                            <button type="submit" class="learn">Learn More <i class="bx bx-right-arrow-alt"></i></button>
+                            <a href="./about.html"><button type="button" class="about">About More <i class="bx bx-right-arrow-alt"></i></button></a>
+                            <a href="./inventory_grid.html"><button type="button" class="learn">View Inventory <i class="bx bx-right-arrow-alt"></i></button></a>
                         </div>
                     </div>
-
                     <div class="col-2">
-                        <img src="../img/home/hero-1.png" alt="">
+                        <img src="./img/home/hero-1.png" alt="Hero Car 1">
                     </div>
                 </div>
-
                 <div class="swiper-slide slide-two">
                     <div class="col-1">
                         <h4>Welcome to RACX!</h4>
                         <h1>best way to find <br>your <span>dream</span> car</h1>
-                        <p>Lorem ipsum, our product are well made and available worldwide.</p>
-
+                        <p>Drive away in luxury and performance with certified dealer warranties.</p>
                         <div class="button">
-                            <button type="submit" class="about">About More <i class="bx bx-right-arrow-alt"></i></button>
-                            <button type="submit" class="learn">Learn More <i class="bx bx-right-arrow-alt"></i></button>
+                            <a href="./about.html"><button type="button" class="about">About More <i class="bx bx-right-arrow-alt"></i></button></a>
+                            <a href="./inventory_grid.html"><button type="button" class="learn">View Inventory <i class="bx bx-right-arrow-alt"></i></button></a>
                         </div>
                     </div>
-
                     <div class="col-2">
-                        <img src="../img/home/hero-2.png" alt="">
+                        <img src="./img/home/hero-2.png" alt="Hero Car 2">
                     </div>
-                </div> 
-                
+                </div>
                 <div class="swiper-slide slide-three">
                     <div class="col-1">
                         <h4>Welcome to RACX!</h4>
                         <h1>best way to find <br>your <span>dream</span> car</h1>
-                        <p>Lorem ipsum, our product are well made and available worldwide.</p>
-
+                        <p>Compare top automotive brands and book a test drive today.</p>
                         <div class="button">
-                            <button type="submit" class="about">About More <i class="bx bx-right-arrow-alt"></i></button>
-                            <button type="submit" class="learn">Learn More <i class="bx bx-right-arrow-alt"></i></button>
+                            <a href="./about.html"><button type="button" class="about">About More <i class="bx bx-right-arrow-alt"></i></button></a>
+                            <a href="./inventory_grid.html"><button type="button" class="learn">View Inventory <i class="bx bx-right-arrow-alt"></i></button></a>
                         </div>
                     </div>
-
                     <div class="col-2">
-                        <img src="../img/home/hero-3.png" alt="Hero car">
+                        <img src="./img/home/hero-3.png" alt="Hero Car 3">
                     </div>
                 </div>
-                </div>
             </div>
-            <div class="swiper-button-next"></div>      
-            <div class="swiper-buuton-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
         </div>
     </div>
-    <div class="home">
 
-    </div>
-
-    <!------------perfect car section start-------------->
+    <!--perfect car section start-->
     <div class="search">
         <div class="find">
             <h3>Let's Find Your Perfect Car</h3>
@@ -205,148 +185,130 @@
                 <h4>Car Condition</h4>
                 <select>
                     <option value="">All Status</option>
-                    <option value="">New Car</option>
-                    <option value="">Used Car</option>
+                    <option value="New">New Car</option>
+                    <option value="Used">Used Car</option>
                 </select>
             </div>
             <div class="find-item">
                 <h4>Brand Name</h4>
                 <select>
                     <option value="">All Brand</option>
-                    <option value="">BMW</option>
-                    <option value="">Ferrai</option>
-                    <option value="">Marcediz Benz</option>
-                    <option value="">Hyundi</option>
-                    <option value="">Nissan</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Ferrari">Ferrari</option>
+                    <option value="Mercedes">Mercedes Benz</option>
+                    <option value="Hyundai">Hyundai</option>
+                    <option value="Nissan">Nissan</option>
                 </select>
             </div>
             <div class="find-item">
                 <h4>Car Model</h4>
                 <select>
                     <option value="">All Model</option>
-                    <option value="">3-Series</option>
-                    <option value="">Camera</option>
-                    <option value="">Camera</option>
-                    <option value="">G-TR</option>
-                    <option value="">Macan</option>
+                    <option value="3-Series">3-Series</option>
+                    <option value="Camry">Camry</option>
+                    <option value="GT-R">GT-R</option>
+                    <option value="Macan">Macan</option>
                 </select>
             </div>
             <div class="find-item">
                 <h4>All Years</h4>
                 <select>
-                    <option value="">2026</option>
-                    <option value="">2025</option>
-                    <option value="">2024</option>
-                    <option value="">2023</option>
-                    <option value="">2022</option>
-                    <option value="">2021</option>
+                    <option value="">All Years</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
                 </select>
             </div>
             <div class="find-item">
-                <h4>Choose Milieage</h4>
+                <h4>Fuel Type</h4>
                 <select>
-                    <option value="">All Milieage</option>
-                    <option value="">2000 Milies</option>
-                    <option value="">3000 Milies</option>
-                    <option value="">4000 Milies</option>
-                    <option value="">5000 Milies</option>
+                    <option value="">All Fuel</option>
+                    <option value="Hybrid">Hybrid</option>
+                    <option value="Gas">Gas</option>
+                    <option value="Diesel">Diesel</option>
+                    <option value="Electric">Electric</option>
                 </select>
             </div>
             <div class="find-item">
-                <h4>Price Range</h4>
+                <h4>Transmission</h4>
                 <select>
-                    <option value="">All Model</option>
-                    <option value="">$1,000-$5,000</option>
-                    <option value="">$5,000-$10,000</option>
-                    <option value="">$15,000-$20,000</option>
-                    <option value="">$50,000-$100,000</option>
-                    <option value="">$100,000-$1,000,000</option>
+                    <option value="">All Transmission</option>
+                    <option value="Automatic">Automatic</option>
+                    <option value="Manual">Manual</option>
                 </select>
             </div>
             <div class="find-item">
                 <h4>Body Type</h4>
                 <select>
                     <option value="">All Body Type</option>
-                    <option value="">Sedan</option>
-                    <option value="">UCompact</option>
-                    <option value="">Coupe</option>
-                    <option value="">Wagon</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="Compact">Compact</option>
+                    <option value="Coupe">Coupe</option>
+                    <option value="Wagon">Wagon</option>
                 </select>
             </div>
             <div class="search-btn">
-                <button class="bx bx-search"><i>Find Your Car</i></button>
+                <button type="button"><i class="bx bx-search"></i> Find Your Car</button>
             </div>
         </div>
     </div>
-    <!----------market section start---------------->
+
+    <!--market section start-->
     <section class="market">
         <div class="col-3">
-            <img class="one" src="/img/market/01.png" alt="">
+            <img class="one" src="./img/market/01.png" alt="">
             <div class="service">
-                <img class="two" src="/img/market/2.JPG" alt="">
+                <img class="two" src="./img/market/2.JPG" alt="">
                 <span>30 years of <br> quality service</span>
             </div>
         </div>
         <div class="col-4">
             <h4><i class="bx bx-car"></i>About Us</h4>
             <h3>World Largest <span>Car <br> Dealer </span> Marketplace.</h3>
-            <p class="text">I have grown trust of our constumers by giving htem quality cars, we asume you the best.</p>
-
-            <p class="p1"><i class="bx bx-last-page" ></i>We are her for you.</p>
-            <p class="p1"><i class="bx bx-last-page" ></i>We are her for you.</p>
-            <p class="p1"><i class="bx bx-last-page" ></i>We are her for you.</p>
-
-            <button>Discover More <i class="bx bx-right-arrow-alt"></i></button>
+            <p class="text">We have earned the trust of our customers by delivering certified, top-quality cars.</p>
+            <p class="p1"><i class="bx bx-last-page"></i>150-point mechanical and safety inspection.</p>
+            <p class="p1"><i class="bx bx-last-page"></i>Transparent upfront pricing with no hidden charges.</p>
+            <p class="p1"><i class="bx bx-last-page"></i>Fast financing approval and nationwide delivery.</p>
+            <a href="./about.html"><button>Discover More <i class="bx bx-right-arrow-alt"></i></button></a>
         </div>
     </section>
-    <!------------count section start-------------->
+
+    <!--count section start-->
     <div class="container">
-        <div class="container">
-            <img src="/img/icons/1.JPG" alt="">
+        <div class="container-box">
+            <img src="./img/icons/1.JPG" alt="">
             <span class="num" data-value="500">000</span>
             <span class="text"><i class="bx bx-plus"></i>Available Cars</span>
         </div>
-            <div class="container">
-        <div class="container">
-            <img src="/img/icons/2.JPG" alt="">
+        <div class="container-box">
+            <img src="./img/icons/2.JPG" alt="">
             <span class="num" data-value="900">000</span>
             <span class="text"><i class="bx bx-plus"></i>Happy Clients</span>
         </div>
-            <div class="container">
-        <div class="container">
-            <img src="/img/icons/3.JPG" alt="">
+        <div class="container-box">
+            <img src="./img/icons/3.JPG" alt="">
             <span class="num" data-value="1500">000</span>
             <span class="text"><i class="bx bx-plus"></i>Team Workers</span>
         </div>
-            <div class="container">
-        <div class="container">
-            <img src="/img/icons/4.JPG" alt="">
-            <span class="num" data-value="1200">000</span>
+        <div class="container-box">
+            <img src="./img/icons/4.JPG" alt="">
+            <span class="num" data-value="30">000</span>
             <span class="text"><i class="bx bx-plus"></i>Years Of Experience</span>
         </div>
     </div>
-    <!-------------arrivals section start------------->
+
+    <!--arrivals section start-->
     <section class="arrivals">
         <h4><i class="bx bx-car"></i>new arrivals</h4>
-        <h1>let's check lastest <span>Cars</span></h1>
-
+        <h1>let's check latest <span>Cars</span></h1>
         <div class="arr-row">
             <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/01.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
+                <div class="image"><img src="./img/arrivals/01.jpg" alt="Mercedes Benz"></div>
+                <h5>Mercedes Benz C-Class</h5>
                 <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    <div class="review"><span>5.0 (5.8k Review)</span></div>
                 </div>
                 <div class="features">
                     <span><i class="bx bx-error-circle"></i>Automatic</span>
@@ -356,593 +318,240 @@
                 </div>
                 <div class="price">
                     <p>$45,620</p>
-                    <button>Details</button>
+                    <a href="./inventory_single.html"><button>Details</button></a>
                 </div>
             </div>
             <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/02.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
+                <div class="image"><img src="./img/arrivals/02.jpg" alt="BMW M4"></div>
+                <h5>BMW M4 Competition</h5>
                 <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    <div class="review"><span>5.0 (4.1k Review)</span></div>
                 </div>
                 <div class="features">
                     <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
+                    <span><i class="bx bx-label"></i>12.10km</span>
+                    <span><i class="bx bx-car"></i>Model 2024</span>
+                    <span><i class="bx bx-target-lock"></i>Gas</span>
+                </div>
+                <div class="price">
+                    <p>$78,500</p>
+                    <a href="./inventory_single.html"><button>Details</button></a>
+                </div>
+            </div>
+            <div class="arr-col">
+                <div class="image"><img src="./img/arrivals/03.jpg" alt="Audi RS7"></div>
+                <h5>Audi RS7 Sportback</h5>
+                <div class="rating">
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
+                    <div class="review"><span>5.0 (3.9k Review)</span></div>
+                </div>
+                <div class="features">
+                    <span><i class="bx bx-error-circle"></i>Automatic</span>
+                    <span><i class="bx bx-label"></i>9.8km</span>
                     <span><i class="bx bx-car"></i>Model 2023</span>
                     <span><i class="bx bx-target-lock"></i>Hybrid</span>
                 </div>
                 <div class="price">
-                    <p>$555,620</p>
-                    <button>Details</button>
+                    <p>$112,000</p>
+                    <a href="./inventory_single.html"><button>Details</button></a>
                 </div>
             </div>
             <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/03.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
+                <div class="image"><img src="./img/arrivals/04.jpg" alt="Tesla Model S"></div>
+                <h5>Tesla Model S Plaid</h5>
                 <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i></div>
+                    <div class="review"><span>5.0 (6.2k Review)</span></div>
                 </div>
                 <div class="features">
                     <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
+                    <span><i class="bx bx-label"></i>0.0km</span>
+                    <span><i class="bx bx-car"></i>Model 2025</span>
+                    <span><i class="bx bx-target-lock"></i>Electric</span>
                 </div>
                 <div class="price">
-                    <p>$30,620</p>
-                    <button>Details</button>
-                </div>
-            </div>
-            <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/04.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
-                <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
-                </div>
-                <div class="features">
-                    <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
-                </div>
-                <div class="price">
-                    <p>$100,620</p>
-                    <button>Details</button>
-                </div>
-            </div>
-            <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/05.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
-                <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
-                </div>
-                <div class="features">
-                    <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
-                </div>
-                <div class="price">
-                    <p>$25,620</p>
-                    <button>Details</button>
-                </div>
-            </div>
-            <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/06.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
-                <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
-                </div>
-                <div class="features">
-                    <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
-                </div>
-                <div class="price">
-                    <p>$145,620</p>
-                    <button>Details</button>
-                </div>
-            </div>
-            <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/07.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
-                <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
-                </div>
-                <div class="features">
-                    <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
-                </div>
-                <div class="price">
-                    <p>$49,420</p>
-                    <button>Details</button>
-                </div>
-            </div>
-            <div class="arr-col">
-                <div class="image">
-                    <img src="/img/arrivals/08.jpg" alt="">
-                </div>
-                <h5>Mercedes Benz Car</h5>
-                <div class="rating">
-                    <div class="stars">
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star"></i>
-                        <i class="bx bxs star-half"></i>
-                    </div>
-                    <div class="review">
-                        <span>5.0 (5.8.5k Review)</span>
-                    </div>
-                </div>
-                <div class="features">
-                    <span><i class="bx bx-error-circle"></i>Automatic</span>
-                    <span><i class="bx bx-label"></i>10.15km</span>
-                    <span><i class="bx bx-car"></i>Model 2023</span>
-                    <span><i class="bx bx-target-lock"></i>Hybrid</span>
-                </div>
-                <div class="price">
-                    <p>$115,620</p>
-                    <button>Details</button>
+                    <p>$89,990</p>
+                    <a href="./inventory_single.html"><button>Details</button></a>
                 </div>
             </div>
         </div>
-
-        <button class="load">Learn More <i class="bx bx-sync"></i></button>
+        <a href="./inventory_grid.html"><button class="load">Learn More <i class="bx bx-sync"></i></button></a>
     </section>
-    <!------------body type section start-------------->
+
+    <!--body type section start-->
     <section class="type">
         <h4><i class="bx bx-car"></i>Car Category</h4>
         <h1>Car By Body <span>Types</span></h1>
-
         <div class="type-row">
-            <div class="type-col">
-                <img src="/img/type/01.png" alt="">
-                <h5>Sedan</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/02.png" alt="">
-                <h5>Compact</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/03.png" alt="">
-                <h5>Covertible</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/04.png" alt="">
-                <h5>Wagon</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/05.png" alt="">
-                <h5>Sports</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/06.png" alt="">
-                <h5>Pickup</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/07.png" alt="">
-                <h5>Family MPV</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/08.png" alt="">
-                <h5>Coupe</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/09.png" alt="">
-                <h5>Electric</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/10.png" alt="">
-                <h5>Luxury</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/11.png" alt="">
-                <h5>Science</h5>
-            </div>
-            <div class="type-col">
-                <img src="/img/type/12.png" alt="">
-                <h5>Design</h5>
-            </div>
+            <div class="type-col"><img src="./img/type/01.png" alt=""><h5>Sedan</h5></div>
+            <div class="type-col"><img src="./img/type/02.png" alt=""><h5>Compact</h5></div>
+            <div class="type-col"><img src="./img/type/03.png" alt=""><h5>Convertible</h5></div>
+            <div class="type-col"><img src="./img/type/04.png" alt=""><h5>Wagon</h5></div>
+            <div class="type-col"><img src="./img/type/05.png" alt=""><h5>Sports</h5></div>
+            <div class="type-col"><img src="./img/type/06.png" alt=""><h5>Pickup</h5></div>
+            <div class="type-col"><img src="./img/type/07.png" alt=""><h5>Family MPV</h5></div>
+            <div class="type-col"><img src="./img/type/08.png" alt=""><h5>Coupe</h5></div>
+            <div class="type-col"><img src="./img/type/09.png" alt=""><h5>Electric</h5></div>
+            <div class="type-col"><img src="./img/type/10.png" alt=""><h5>Luxury</h5></div>
         </div>
     </section>
-    <!------------play button section start-------------->
-    <section class="play">
-        <a href="#">
-            <div class="play-btn">
-                <i class="bx bx-play"></i>
-            </div>
-        </a>
-    </section>
-    <!------------dealer section start-------------->
-    <scetion class="dealer">
+
+    <!--dealer section start-->
+    <section class="dealer">
         <h4><i class="bx bx-car"></i>Car Dealers</h4>
         <h1>Best Dealers In <span>Your City</span></h1>
-
         <div class="deal-now">
             <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/01.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
+                <div class="image"><img src="./img/dealer/01.png" alt=""></div>
+                <div class="list"><span>25 Listing</span></div>
+                <h5>Automotive Gear</h5>
                 <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
                 <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
             </div>
             <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/02.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
+                <div class="image"><img src="./img/dealer/02.png" alt=""></div>
+                <div class="list"><span>18 Listing</span></div>
+                <h5>Apex Motors</h5>
+                <p><i class="bx bx-location-plus"></i>14 Victoria Island, Lagos</p>
+                <p><i class="bx bx-phone"></i>+234 703 523 3043</p>
+            </div>
+            <div class="deal-col1">
+                <div class="image"><img src="./img/dealer/03.png" alt=""></div>
+                <div class="list"><span>32 Listing</span></div>
+                <h5>Elite Auto Hub</h5>
+                <p><i class="bx bx-location-plus"></i>88 Airport Road, Benin City</p>
                 <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
             </div>
             <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/03.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
-            </div>
-            <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/04.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
-            </div>
-            <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/05.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
-            </div>
-            <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/06.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
-            </div>
-            <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/07.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
-            </div>
-            <div class="deal-col1">
-                <div class="image">
-                    <img src="/img/dealer/08.png" alt="">
-                </div>
-                <div class="list">
-                    <span>25 Listing</span>
-                </div>
-                <h5>Automative Gaer</h5>
-                <p><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</p>
-                <p><i class="bx bx-phone"></i>+234 904 771 5206</p>
+                <div class="image"><img src="./img/dealer/04.png" alt=""></div>
+                <div class="list"><span>12 Listing</span></div>
+                <h5>Prestige Rides</h5>
+                <p><i class="bx bx-location-plus"></i>102 Maitama District, Abuja</p>
+                <p><i class="bx bx-phone"></i>+234 703 523 3043</p>
             </div>
         </div>
-    </scetion>
-    <!-----------quality section start--------------->
+    </section>
+
+    <!--quality section start-->
     <section class="quality">
         <div class="qul-row">
             <div class="col-1">
                 <div class="qul-one">
-                    <div class="number">
-                        <img src="/img/quality/1.JPG" alt="">
-                        <h2>01</h2>
-                    </div>
+                    <div class="number"><img src="./img/quality/1.JPG" alt=""><h2>01</h2></div>
                     <h5>best quality cars</h5>
-                    <p>We got your your dream car.</p>
+                    <p>Every vehicle undergoes a rigorous multi-point inspection.</p>
                 </div>
                 <div class="qul-one">
-                    <div class="number">
-                        <img src="/img/quality/2.JPG" alt="">
-                        <h2>02</h2>
-                    </div>
-                    <h5>best quality cars</h5>
-                    <p>We got your your dream car.</p>
+                    <div class="number"><img src="./img/quality/2.JPG" alt=""><h2>02</h2></div>
+                    <h5>certified mechanics</h5>
+                    <p>Serviced by factory-trained automotive technicians.</p>
                 </div>
             </div>
-
             <div class="col-1 center">
                 <div class="qul-one">
-                    <div class="number">
-                        <img src="/img/quality/3.JPG" alt="">
-                        <h2>03</h2>
-                    </div>
-                    <h5>best quality cars</h5>
-                    <p>We got your your dream car.</p>
+                    <div class="number"><img src="./img/quality/3.JPG" alt=""><h2>03</h2></div>
+                    <h5>popular brands</h5>
+                    <p>Wide selection of luxury, sports, and family vehicles.</p>
                 </div>
                 <div class="qul-one">
-                    <div class="number">
-                        <img src="/img/quality/4.JPG" alt="">
-                        <h2>04</h2>
-                    </div>
-                    <h5>best quality cars</h5>
-                    <p>We got your your dream car.</p>
+                    <div class="number"><img src="./img/quality/4.JPG" alt=""><h2>04</h2></div>
+                    <h5>reasonable price</h5>
+                    <p>Competitive market rates with flexible financing.</p>
                 </div>
             </div>
             <div class="col-2">
                 <h4><i class="bx bx-car"></i>Why Choose Us</h4>
-                <h3>We are dedicated <span>to <br> provide</span>quality service.</h3>
-                <p>One of the best car around. Mega fast engine, everybody's dream car</p>
-
-                <img src="/img/quality/01 - car.png" alt="">
+                <h3>We are dedicated <span>to <br> provide</span> quality service.</h3>
+                <p>From browsing to test-driving and financing, RACX makes owning your dream car effortless.</p>
+                <img src="./img/quality/01 - car.png" alt="">
             </div>
-        </div>  
+        </div>
     </section>
-    <!-----------brand section start--------------->
+
+    <!--brand section start-->
     <section class="brand">
         <h4><i class="bx bx-car"></i>Car Dealers</h4>
         <h1>Our Top Quality <span>Brand</span></h1>
-
         <div class="brand-row">
-            <div class="brand-col">
-                <img src="/img/brand/01.png" alt="">
-                <h5>Ferrari</h5>
-            </div>
-            <div class="brand-col">
-                <img src="/img/brand/02.png" alt="">
-                <h5>BMW</h5>
-            </div>
-            <div class="brand-col">
-                <img src="/img/brand/03.png" alt="">
-                <h5>Hyundari</h5>
-            <div class="brand-col">
-                <img src="/img/brand/04.png" alt="">
-                <h5>Toyota</h5>
-            </div>
-            <div class="brand-col">
-                <img src="/img/brand/05.png" alt="">
-                <h5>BWM</h5>
-            </div>
-            <div class="brand-col">
-                <img src="/img/brand/06.png" alt="">
-                <h5>Nissan</h5>
-            </div>
+            <div class="brand-col"><img src="./img/brand/01.png" alt=""><h5>Ferrari</h5></div>
+            <div class="brand-col"><img src="./img/brand/02.png" alt=""><h5>BMW</h5></div>
+            <div class="brand-col"><img src="./img/brand/03.png" alt=""><h5>Hyundai</h5></div>
+            <div class="brand-col"><img src="./img/brand/04.png" alt=""><h5>Toyota</h5></div>
+            <div class="brand-col"><img src="./img/brand/05.png" alt=""><h5>Mercedes</h5></div>
+            <div class="brand-col"><img src="./img/brand/06.png" alt=""><h5>Nissan</h5></div>
         </div>
     </section>
-    <!-------------client section start------------->
+
+    <!--client section start-->
     <section class="client">
         <h4><i class="bx bx-car"></i>Testimonials</h4>
-        <h1>What Our Client <span>Say's</span></h1>
-
+        <h1>What Our Client <span>Says</span></h1>
         <div class="swiper myClient">
             <div class="swiper-wrapper">
                 <div class="swiper-slide slide">
-                    <img src="/img/client/01.jpg" alt="">
+                    <img src="./img/client/01.jpg" alt="">
                     <h5>Gardo Novak</h5>
                     <span>Customer</span>
-                    <p>Know your need and give your Car, Really!</p>
-                    <div class="stars">
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star-half"></i>
-                    </div>    
+                    <p>Smooth buying experience from start to finish. Highly recommended!</p>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
                 </div>
                 <div class="swiper-slide slide">
-                    <img src="/img/client/02.jpg" alt="">
-                    <h5>Gardo Novak</h5>
+                    <img src="./img/client/02.jpg" alt="">
+                    <h5>Sarah Jenkins</h5>
                     <span>Customer</span>
-                    <p>Know your need and give your Car, Really!</p>
-                    <div class="stars">
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star-half"></i>
-                    </div>    
+                    <p>Found my exact Mercedes C-Class at a great price with fast financing.</p>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i></div>
                 </div>
                 <div class="swiper-slide slide">
-                    <img src="/img/client/03.jpg" alt="">
-                    <h5>Gardo Novak</h5>
+                    <img src="./img/client/03.jpg" alt="">
+                    <h5>David Okafor</h5>
                     <span>Customer</span>
-                    <p>Know your need and give your Car, Really!</p>
-                    <div class="stars">
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star-half"></i>
-                    </div>    
-                </div>
-                <div class="swiper-slide slide">
-                    <img src="/img/client/04.jpg" alt="">
-                    <h5>Gardo Novak</h5>
-                    <span>Customer</span>
-                    <p>Know your need and give your Car, Really!</p>
-                    <div class="stars">
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star-half"></i>
-                    </div>    
-                </div>
-                <div class="swiper-slide slide">
-                    <img src="/img/client/05.jpg" alt="">
-                    <h5>Gardo Novak</h5>
-                    <span>Customer</span>
-                    <p>Know your need and give your Car, Really!</p>
-                    <div class="stars">
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star"></i>
-                        <i class="bx bxs-star-half"></i>
-                    </div>    
+                    <p>Transparent inspection history and friendly support team.</p>
+                    <div class="stars"><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i></div>
                 </div>
             </div>
         </div>
-
     </section>
-    <!------------download section start-------------->
-    <section class="download">
-        <div class="app-row">
-            <div class="app-col">
-                <h4><i class="bx bx-car"></i>get our app</h4>
-                <h1 class="racx">download <span>our racx</span> <br>app for free</h1>
-                <p class="text">Get your dream Car today</p>
-
-                <div class="button">
-                    <a href="#" class="google">
-                        <img src="/img/download/play-store.png" alt="" srcset="">
-                        <div class="text">
-                            <span>get it on</span>
-                            <p>Google Play</p>
-                        </div>
-                    </a>
-
-                    <a href="#" class="apple">
-                    <img src="/img/download/app-store.png" alt="" srcset="">
-                    <div class="text">
-                        <span>get it on</span>
-                        <p>App Store</p>
-                    </div>
-                    </a>
-                </div>
-            </div>
-            <div class="app-col">
-                <img class= "down" src="/img/download/01.png" alt="">
-            </div>
-        </div>
-    </section>
-    <!------------footer section start-------------->
+    <!--footer section start-->
     <div class="footer">
         <div class="footer-row">
             <div class="footer-col">
-                <img src="/img/logo/logo-light.png" alt="">
-                <p class="text">Lorem ipsum dolor si amet consectetur</p>
+                <img src="./img/logo/logo-light.png" alt="RACX">
+                <p class="text">Your trusted marketplace for quality new and pre-owned vehicles.</p>
                 <span><i class="bx bx-phone"></i>+234 904 7715 206</span>
-                <span><i class="bx bx-location-plus"></i>+234 904 7715 206</span>
-                <span><i class="bx bx-envelope"></i>+234 904 7715 206</span>
+                <span><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</span>
+                <span><i class="bx bx-envelope"></i>oseagwinagabriel@gmail.com</span>
             </div>
             <div class="footer-col">
                 <h5>Quick Links</h5>
-                <a href=""><i class="bx bx-chevron-right"></i>About Us</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Update News</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Testimonials</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Terms Of Services</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Privacy Policy</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Our Dealers</a>
+                <a href="./about.html"><i class="bx bx-chevron-right"></i>About Us</a>
+                <a href="./blog.html"><i class="bx bx-chevron-right"></i>Update News</a>
+                <a href="./testimonial.html"><i class="bx bx-chevron-right"></i>Testimonials</a>
+                <a href="./extra_pages.html"><i class="bx bx-chevron-right"></i>Terms Of Services</a>
+                <a href="./extra_pages.html"><i class="bx bx-chevron-right"></i>Privacy Policy</a>
+                <a href="./dealer.html"><i class="bx bx-chevron-right"></i>Our Dealers</a>
             </div>
             <div class="footer-col">
                 <h5>Support Center</h5>
-                <a href=""><i class="bx bx-chevron-right"></i>FAQ's</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Affiliates</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Booking Tips</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Sell Vehicles</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Contact Us</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Sitemap</a>
+                <a href="./faq.html"><i class="bx bx-chevron-right"></i>FAQ's</a>
+                <a href="./price.html"><i class="bx bx-chevron-right"></i>Pricing Plans</a>
+                <a href="./calculator.html"><i class="bx bx-chevron-right"></i>Loan Calculator</a>
+                <a href="./addListing.html"><i class="bx bx-chevron-right"></i>Sell Vehicles</a>
+                <a href="./contact.html"><i class="bx bx-chevron-right"></i>Contact Us</a>
+                <a href="./inventory_grid.html"><i class="bx bx-chevron-right"></i>Inventory</a>
             </div>
             <div class="footer-col">
                 <h5>Newsletter</h5>
-                <p class="text">Lorem ipsum dolor sit consectetur.</p>
-                <input type="text" placeholder="Your Email">
-                <button>Subscribe Now <i class="bx bx1-telegram"></i></button>
+                <p class="text">Subscribe to get the latest car deals and updates.</p>
+                <form id="newsletterForm">
+                    <input type="email" required placeholder="Your Email">
+                    <button type="submit">Subscribe Now <i class="bx bxl-telegram"></i></button>
+                </form>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; Copyright 2023 <span>RACX</span>All Right Reserved.</p>
+            <p>&copy; Copyright 2026 <span>RACX</span> All Rights Reserved.</p>
             <div class="social">
                 <i class="bx bxl-facebook"></i>
                 <i class="bx bxl-twitter"></i>
@@ -950,17 +559,10 @@
                 <i class="bx bxl-youtube"></i>
             </div>
         </div>
-
-        <!---scroll Top Button Adding-->
-        <a href="#" class="scrollBtn">
-            <i class='bx bxs-chevrons-up'></i>
-        </a>
+        <a href="#" class="scrollBtn"><i class='bx bxs-chevrons-up'></i></a>
     </div>
 
-    <!------------swiper js link-------------->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <!-------------------------->
-    <!----custom script file---->
     <script src="./js/script.js"></script>
 </body>
 </html>

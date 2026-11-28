@@ -3,193 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shop Single Page - RACX</title>
-    <!---title    
-    swiper css link-->
+    <title>Reset Password - RACX</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <!---custom css link--->
     <link rel="stylesheet" href="style.css">
-    <!---boxicon cdn link--->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
-
-
 </head>
 <body>
-    
-        <!--top header section start-->
+    <!--top header section start-->
     <div class="top-header">
         <div class="out-box">
             <div class="inside-box">
                 <div class="col-1">
-                    <span><i class='bx bxs-envelope'></i>oseagwinagabrielgmail.com</span>
+                    <span><i class='bx bxs-envelope'></i>oseagwinagabriel@gmail.com</span>
                     <span><i class='bx bxs-phone'></i>+(234) 703 523 3043</span>
                     <span><i class='bx bxs-alarm'></i>Mon - Sat (08 AM - 10PM)</span>
                 </div>
                 <div class="col-2">
-                    <a href="./login.html"><i class='bx bx-right-arrow-alt' ></i>Login</a>
-                    <a href="./logout.html"><i class='bx bx-user' ></i>Register</a>
+                    <a href="./login.html"><i class='bx bx-right-arrow-alt'></i>Login</a>
+                    <a href="./register.html"><i class='bx bx-user'></i>Register</a>
                     <span>Follow Us</span>
                     <div class="socials">
-                        <a href="https://facebook.com/xilver"><i class='bx bxl-facebook' ></i>FBP</a>
-                        <i class='bx bxl-instagram' ></i>
-                        <i class='bx bxl-twitter' ></i>
-                        <i class='bx bxl-linkedin' ></i>
+                        <a href="https://facebook.com/xilver" target="_blank"><i class='bx bxl-facebook'></i></a>
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <!----navbar section start---->
+
+    <!--navbar section start-->
     <header class="header">
         <div class="logo">
-            <img src="./logo.png" alt="">
+            <a href="./index.html"><img src="./logo.png" alt="RACX"></a>
         </div>
         <nav>
             <div class="navbar">
-                <div class="navLink">
+                <ul class="navLink">
                     <li><a href="./index.html">HOME</a></li>
                     <li><a href="./about.html">About</a></li>
-                    <li><a href="#">Inventory<i class='bx bx-chevron-down' ></i></a>
+                    <li><a href="#">Inventory<i class='bx bx-chevron-down'></i></a>
                         <ul class="drop-down">
                             <li><a href="./inventory_grid.html">Inventory Grid</a></li>
                             <li><a href="./inventory_list.html">Inventory List</a></li>
                             <li><a href="./inventory_single.html">Inventory Single</a></li>
                         </ul>
                     </li>
-                    <li><a href="#">Pages<i class='bx bx-chevron-down' ></i></a>
-                    <ul class="drop-down">
-                        <li><a href="/about.html">About</a></li>
-                        <li><a href="#">Car Listing<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-two">
-                                <li><a href="./listing_grid.html">Listing Grid</a></li>
-                                <li><a href="./listing_list.html">Listing List</a></li>
-                                <li><a href="./listing_single.html">Listing Single</a></li>
-                                <li><a href="./compare.html">Compare</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">My Account<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-three">
-                                <li><a href="./dashboard.html">Dashboard</a></li>
-                                <li><a href="./profile.html">My Profile</a></li>
-                                <li><a href="./listing.html">My Listings</a></li>
-                                <li><a href="./addListing.html">Add Listings</a></li>
-                                <li><a href="./favorites.html">My Favorites</a></li>
-                                <li><a href="./message.html">Message</a></li>
-                                <li><a href="./settings.html">Settings</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">Authentication<i class='bx bx-chevron-right chev' ></i></a>
-                            <ul class="drop-down-four">
-                                <li><a href="./login.html">Login</a></li>
-                                <li><a href="./logout.html">Register</a></li>
-                                <li><a href="./reset.html">Forget Password</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="#">Services<i class='bx bx-chevron-right chev' ></i></a>
-                <ul class="drop-down-five">
-                    <li><a href="./services.html">Services</a></li>
-                    <li><a href="./service_single.html">Service Single</a></li>
+                    <li><a href="#">Pages<i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./about.html">About</a></li>
+                            <li><a href="#">Car Listing<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-two">
+                                    <li><a href="./listing_grid.html">Listing Grid</a></li>
+                                    <li><a href="./listing_list.html">Listing List</a></li>
+                                    <li><a href="./listing_single.html">Listing Single</a></li>
+                                    <li><a href="./compare.html">Compare</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">My Account<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-three">
+                                    <li><a href="./dashboard.html">Dashboard</a></li>
+                                    <li><a href="./profile.html">My Profile</a></li>
+                                    <li><a href="./listing.html">My Listings</a></li>
+                                    <li><a href="./addListing.html">Add Listings</a></li>
+                                    <li><a href="./favorites.html">My Favorites</a></li>
+                                    <li><a href="./message.html">Message</a></li>
+                                    <li><a href="./settings.html">Settings</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Authentication<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-four">
+                                    <li><a href="./login.html">Login</a></li>
+                                    <li><a href="./register.html">Register</a></li>
+                                    <li><a href="./reset.html">Forget Password</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Services<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-five">
+                                    <li><a href="./services.html">Services</a></li>
+                                    <li><a href="./service_single.html">Service Single</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">Dealer<i class='bx bx-chevron-right chev'></i></a>
+                                <ul class="drop-down-six">
+                                    <li><a href="./dealer.html">Dealer</a></li>
+                                    <li><a href="./dealer_single.html">Dealer Single</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./extra_pages.html">Extra Pages</a></li>
+                            <li><a href="./team.html">Our Team</a></li>
+                            <li><a href="./price.html">Pricing Plan</a></li>
+                            <li><a href="./calculator.html">Calculator</a></li>
+                            <li><a href="./faq.html">FAQ</a></li>
+                            <li><a href="./testimonial.html">Testimonials</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Shop <i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./shop.html">Shop</a></li>
+                            <li><a href="./shop_cart.html">Shop Cart</a></li>
+                            <li><a href="./shop_checkout.html">Shop Checkout</a></li>
+                            <li><a href="./shop_single.html">Shop Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Blog<i class='bx bx-chevron-down'></i></a>
+                        <ul class="drop-down">
+                            <li><a href="./blog.html">Blog</a></li>
+                            <li><a href="./blog_single.html">Blog Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="./contact.html">Contact</a></li>
                 </ul>
-            </li>
-            <li><a href="#">Dealer<i class='bx bx-chevron-right chev' ></i></a>
-                <ul class="drop-down-six">
-                    <li><a href="./dealer.html">Dealer</a></li>
-                    <li><a href="./dealer_single.html">Dealer Single</a></li>
-                </ul>
-            </li>
-            <li><a href="./extra_pages.html">Extra Pages</a></li>
-            <li><a href="./team.html">Our Team</a></li>
-            <li><a href="./price.html">Pricing Plan</a></li>
-            <li><a href="./calculator. html">Calculator</a></li>
-            <li><a href="./faq.html">FAQ</a></li>
-            <li><a href="./testimonial.html">Testimonials</a></li>
-        </ul>
-    </li>
-    <li><a href="#">Shop <i class='bx bx-chevron-down' ></i></a>
-        <ul class="drop-down">
-            <li><a href="./shop.html">Shop</a></li>
-            <li><a href="./shop_cart.html">Shop Cart</a></li>
-            <li><a href="./shop_checkout.html">Shop Checkout</a></li>
-            <li><a href="./shop_single.html" class="active">Shop Single</a></li>
-        </ul>
-    </li>
-                <li><a href="#">Blog<i class='bx bx-chevron-down' ></i></a>
-                    <ul class="drop-down">
-                        <li><a href="./blog.html">Blog</a></li>
-                        <li><a href="./blog_single.html">Blog Single</a></li>
-                    </ul>
-                </li>
-                <li><a href="./contact.html">Contact</a></li>
-            </ul>                       
-            
-            
-            <div class="others">
-                <i class="bx bx-search"></i>
-                <i class="bx bx-cart-download cart"></i>
-                <button class="addBtn"><i class="bx bx-plus-circle">Add Listing</i></button>
-                <i class="bx bx-menu-alt-left" id="menuBar"></i>
+
+                <div class="others">
+                    <i class="bx bx-search" title="Search"></i>
+                    <i class="bx bx-cart-download cart" title="View Cart"></i>
+                    <button class="addBtn"><i class="bx bx-plus-circle"></i> Add Listing</button>
+                    <i class="bx bx-menu-alt-left" id="menuBar"></i>
+                </div>
             </div>
         </nav>
     </header>
-
-    <!------------Forgot section start------>
-<div class="forgot">
-    <h2>Forget Your Password?</h2>
-    <p>Enter the email address on for your account and we will email you <br> instruction on how to reset your password.</p>
-    
-    <div class="btn">
-        <a href="/signup/login.html">Log In</a>
-        <a href="/signup/logout.html">Sign Up</a>        
+    <div class="Inventory">
+        <h2>Forget Password</h2>
+        <div class="link"><a href="./index.html">Home</a><span>>>></span><p>Reset Password</p></div>
     </div>
-    
-    <div class="InputBx">
-        <label for="">Your Email</label>
-        <input type="text" placeholer="Enter your email">
-        <i class="bx bx-envelope"></i>
+    <div class="calculator" style="max-width:500px; margin:3rem auto;">
+        <div class="cal-col-1" style="width:100%;">
+            <h2>Reset Your Password</h2>
+            <form onsubmit="event.preventDefault(); alert('Password reset link sent to your email!');">
+                <div class="inputBx" style="margin-bottom:1rem;"><input type="email" required placeholder="Enter Your Registered Email"></div>
+                <button type="submit" class="addBtn" style="width:100%; justify-content:center;">Send Reset Link <i class="bx bx-mail-send"></i></button>
+            </form>
+        </div>
     </div>
-    
-    <button>Reset My Password</button>
-</div>
-
-
-    <!------------footer section start-------------->
+    <!--footer section start-->
     <div class="footer">
         <div class="footer-row">
             <div class="footer-col">
-                <img src="/img/logo/logo-light.png" alt="">
-                <p class="text">Lorem ipsum dolor si amet consectetur</p>
+                <img src="./img/logo/logo-light.png" alt="RACX">
+                <p class="text">Your trusted marketplace for quality new and pre-owned vehicles.</p>
                 <span><i class="bx bx-phone"></i>+234 904 7715 206</span>
-                <span><i class="bx bx-location-plus"></i>+234 904 7715 206</span>
-                <span><i class="bx bx-envelope"></i>+234 904 7715 206</span>
+                <span><i class="bx bx-location-plus"></i>25/8 Milford Road, New York</span>
+                <span><i class="bx bx-envelope"></i>oseagwinagabriel@gmail.com</span>
             </div>
             <div class="footer-col">
                 <h5>Quick Links</h5>
-                <a href=""><i class="bx bx-chevron-right"></i>About Us</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Update News</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Testimonials</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Terms Of Services</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Privacy Policy</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Our Dealers</a>
+                <a href="./about.html"><i class="bx bx-chevron-right"></i>About Us</a>
+                <a href="./blog.html"><i class="bx bx-chevron-right"></i>Update News</a>
+                <a href="./testimonial.html"><i class="bx bx-chevron-right"></i>Testimonials</a>
+                <a href="./extra_pages.html"><i class="bx bx-chevron-right"></i>Terms Of Services</a>
+                <a href="./extra_pages.html"><i class="bx bx-chevron-right"></i>Privacy Policy</a>
+                <a href="./dealer.html"><i class="bx bx-chevron-right"></i>Our Dealers</a>
             </div>
             <div class="footer-col">
                 <h5>Support Center</h5>
-                <a href=""><i class="bx bx-chevron-right"></i>FAQ's</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Affiliates</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Booking Tips</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Sell Vehicles</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Contact Us</a>
-                <a href=""><i class="bx bx-chevron-right"></i>Sitemap</a>
+                <a href="./faq.html"><i class="bx bx-chevron-right"></i>FAQ's</a>
+                <a href="./price.html"><i class="bx bx-chevron-right"></i>Pricing Plans</a>
+                <a href="./calculator.html"><i class="bx bx-chevron-right"></i>Loan Calculator</a>
+                <a href="./addListing.html"><i class="bx bx-chevron-right"></i>Sell Vehicles</a>
+                <a href="./contact.html"><i class="bx bx-chevron-right"></i>Contact Us</a>
+                <a href="./inventory_grid.html"><i class="bx bx-chevron-right"></i>Inventory</a>
             </div>
             <div class="footer-col">
                 <h5>Newsletter</h5>
-                <p class="text">Lorem ipsum dolor sit consectetur.</p>
-                <input type="text" placeholder="Your Email">
-                <button>Subscribe Now <i class="bx bx1-telegram"></i></button>
+                <p class="text">Subscribe to get the latest car deals and updates.</p>
+                <form id="newsletterForm">
+                    <input type="email" required placeholder="Your Email">
+                    <button type="submit">Subscribe Now <i class="bx bxl-telegram"></i></button>
+                </form>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; Copyright 2023 <span>RACX</span>All Right Reserved.</p>
+            <p>&copy; Copyright 2026 <span>RACX</span> All Rights Reserved.</p>
             <div class="social">
                 <i class="bx bxl-facebook"></i>
                 <i class="bx bxl-twitter"></i>
@@ -197,12 +184,10 @@
                 <i class="bx bxl-youtube"></i>
             </div>
         </div>
+        <a href="#" class="scrollBtn"><i class='bx bxs-chevrons-up'></i></a>
     </div>
 
-    <!------------swiper js link-------------->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <!-------------------------->
-    <!----custom script file---->
-    <script src="../js/script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
